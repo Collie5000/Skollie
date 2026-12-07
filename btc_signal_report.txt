@@ -1,8 +1,8 @@
-BTC-USD Signal Check (UTC): 2026-12-07 01:04:05
-Price: $46,018.72 USD
-MA20: $46,407.16
-MA50: $46,336.52
-RSI14: 35.81
+BTC-USD Signal Check (UTC): 2026-12-07 09:47:26
+Price: $48,126.79 USD
+MA20: $48,354.88
+MA50: $48,139.49
+RSI14: 30.99
 Signal: HOLD
 Mode: SIGNAL ONLY - NO LIVE TRADES
 Warning: Indicators are not guaranteed predictions.
